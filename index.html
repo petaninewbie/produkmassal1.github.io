@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografis: Pengembangan Produk Massal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 384px;
+            }
+        }
+        .flowchart-arrow {
+            font-size: 2.5rem;
+            line-height: 1;
+            color: #FFD166;
+            transform: translateY(50%);
+        }
+        .flowchart-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .flowchart-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-[#073B4C] mb-2">Pengembangan Produk Massal</h1>
+            <p class="text-lg text-[#118AB2]">Dari Ide Cemerlang Hingga Jutaan Produk di Tangan Anda</p>
+        </header>
+
+        <section class="mb-16">
+            <div class="bg-white rounded-lg shadow-md p-6 md:p-8 text-center">
+                <h2 class="text-3xl font-bold text-[#073B4C] mb-4">Apa Itu Produk Massal?</h2>
+                <p class="max-w-3xl mx-auto text-base mb-6">Produk massal adalah barang yang diproduksi dalam jumlah sangat besar dengan spesifikasi seragam dan biaya rendah per unit. Kunci utamanya adalah <span class="font-semibold text-[#118AB2]">standarisasi</span> dan <span class="font-semibold text-[#06D6A0]">otomatisasi</span> untuk memenuhi permintaan pasar yang luas secara efisien.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                    <div class="bg-[#f0f4f8] p-4 rounded-lg">
+                        <div class="text-4xl mb-2">📈</div>
+                        <h3 class="font-bold text-xl text-[#073B4C]">Volume Tinggi</h3>
+                        <p class="text-sm">Jutaan unit diproduksi untuk skala global.</p>
+                    </div>
+                    <div class="bg-[#f0f4f8] p-4 rounded-lg">
+                        <div class="text-4xl mb-2">⚙️</div>
+                        <h3 class="font-bold text-xl text-[#073B4C]">Spesifikasi Seragam</h3>
+                        <p class="text-sm">Setiap produk identik dan memenuhi standar kualitas.</p>
+                    </div>
+                    <div class="bg-[#f0f4f8] p-4 rounded-lg">
+                        <div class="text-4xl mb-2">💰</div>
+                        <h3 class="font-bold text-xl text-[#073B4C]">Biaya Rendah</h3>
+                        <p class="text-sm">Efisiensi proses menekan harga jual akhir.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-[#073B4C] mb-8">Empat Tahapan Utama Pengembangan</h2>
+            <div class="flex flex-col md:flex-row items-center justify-center space-y-8 md:space-y-0 md:space-x-4">
+                <div class="flowchart-card bg-white rounded-lg shadow-md p-6 w-full md:w-1/4 text-center">
+                    <div class="text-4xl mb-3">💡</div>
+                    <h3 class="font-bold text-lg text-[#073B4C]">1. Ideasi & Riset</h3>
+                    <p class="text-sm">Menggali kebutuhan pasar dan melahirkan konsep produk.</p>
+                </div>
+                <div class="flowchart-arrow hidden md:block">→</div>
+                 <div class="flowchart-arrow block md:hidden transform rotate-90">→</div>
+                <div class="flowchart-card bg-white rounded-lg shadow-md p-6 w-full md:w-1/4 text-center">
+                    <div class="text-4xl mb-3">🎨</div>
+                    <h3 class="font-bold text-lg text-[#073B4C]">2. Desain & Prototipe</h3>
+                    <p class="text-sm">Merancang bentuk, fungsi, dan membuat model uji coba.</p>
+                </div>
+                <div class="flowchart-arrow hidden md:block">→</div>
+                <div class="flowchart-arrow block md:hidden transform rotate-90">→</div>
+                <div class="flowchart-card bg-white rounded-lg shadow-md p-6 w-full md:w-1/4 text-center">
+                    <div class="text-4xl mb-3">🏭</div>
+                    <h3 class="font-bold text-lg text-[#073B4C]">3. Perencanaan Produksi</h3>
+                    <p class="text-sm">Mendesain alur perakitan dan menyiapkan bahan baku.</p>
+                </div>
+                <div class="flowchart-arrow hidden md:block">→</div>
+                <div class="flowchart-arrow block md:hidden transform rotate-90">→</div>
+                <div class="flowchart-card bg-white rounded-lg shadow-md p-6 w-full md:w-1/4 text-center">
+                    <div class="text-4xl mb-3">🚚</div>
+                    <h3 class="font-bold text-lg text-[#073B4C]">4. Produksi & Distribusi</h3>
+                    <p class="text-sm">Memulai perakitan massal dan mengirimkan produk.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-xl font-bold text-center text-[#073B4C] mb-1">Tahap 1: Sumber Ide Produk</h3>
+                <p class="text-center text-sm mb-4">Ide produk baru berasal dari berbagai sumber. Riset pasar yang baik mengidentifikasi peluang terbesar, seperti yang ditunjukkan oleh dominasi kebutuhan pasar.</p>
+                <div class="chart-container">
+                    <canvas id="ideationChart"></canvas>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-xl font-bold text-center text-[#073B4C] mb-1">Tahap 2: Iterasi Penyempurnaan Prototipe</h3>
+                <p class="text-center text-sm mb-4">Prototipe diuji berulang kali. Jumlah revisi menurun seiring dengan semakin matangnya desain, menunjukkan penyempurnaan produk sebelum produksi massal.</p>
+                <div class="chart-container">
+                    <canvas id="prototypeChart"></canvas>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-6">
+                 <h3 class="text-xl font-bold text-center text-[#073B4C] mb-1">Tahap 3: Alokasi Biaya Produksi</h3>
+                <p class="text-center text-sm mb-4">Perencanaan produksi yang efisien mengalokasikan biaya secara cermat. Bahan baku biasanya menjadi komponen terbesar dalam biaya produksi produk fisik.</p>
+                <div class="chart-container">
+                    <canvas id="productionCostChart"></canvas>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-xl font-bold text-center text-[#073B4C] mb-1">Tahap 4: Peningkatan Kapasitas Produksi</h3>
+                <p class="text-center text-sm mb-4">Setelah jalur produksi stabil, kapasitas ditingkatkan secara bertahap untuk memenuhi permintaan pasar global, mencapai jutaan unit per kuartal.</p>
+                <div class="chart-container">
+                    <canvas id="massProductionChart"></canvas>
+                </div>
+            </div>
+        </section>
+        
+        <section class="mb-16">
+             <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center text-[#073B4C] mb-8">Contoh Produk di Sekitar Kita</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div>
+                        <div class="text-6xl mb-3">📱</div>
+                        <h3 class="font-bold text-lg text-[#073B4C]">Ponsel Pintar</h3>
+                        <p class="text-sm">Komponen standar dirakit oleh robot di pabrik raksasa.</p>
+                    </div>
+                    <div>
+                        <div class="text-6xl mb-3">🚗</div>
+                        <h3 class="font-bold text-lg text-[#073B4C]">Mobil</h3>
+                        <p class="text-sm">Jalur perakitan kompleks memproduksi ribuan unit per hari.</p>
+                    </div>
+                    <div>
+                        <div class="text-6xl mb-3">💧</div>
+                        <h3 class="font-bold text-lg text-[#073B4C]">Botol Air Mineral</h3>
+                        <p class="text-sm">Mesin otomatis mencetak dan mengisi ribuan botol per jam.</p>
+                    </div>
+                    <div>
+                        <div class="text-6xl mb-3">👕</div>
+                        <h3 class="font-bold text-lg text-[#073B4C]">Pakaian Jadi</h3>
+                        <p class="text-sm">Produksi skala besar dengan desain standar untuk retail global.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center pt-8 border-t border-gray-300">
+            <p class="text-[#118AB2]">Proses yang cermat dan terstruktur mengubah ide sederhana menjadi produk yang kita gunakan setiap hari.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        function wrapLabel(label, maxWidth) {
+            const words = label.split(' ');
+            let lines = [];
+            let currentLine = words[0];
+
+            for (let i = 1; i < words.length; i++) {
+                if ((currentLine + ' ' + words[i]).length > maxWidth) {
+                    lines.push(currentLine);
+                    currentLine = words[i];
+                } else {
+                    currentLine += ' ' + words[i];
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        }
+    
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+
+        const chartColors = {
+            red: '#FF6B6B',
+            yellow: '#FFD166',
+            green: '#06D6A0',
+            blue: '#118AB2',
+            darkBlue: '#073B4C'
+        };
+
+        const ideationData = {
+            labels: ['Kebutuhan Pasar', 'Inovasi Teknologi', 'Analisis Kompetitor', 'Permintaan Internal'],
+            datasets: [{
+                label: 'Sumber Ide',
+                data: [55, 25, 15, 5],
+                backgroundColor: [chartColors.blue, chartColors.green, chartColors.yellow, chartColors.red],
+                borderColor: '#ffffff',
+                borderWidth: 2,
+                hoverOffset: 4
+            }]
+        };
+        new Chart(document.getElementById('ideationChart'), {
+            type: 'doughnut',
+            data: ideationData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        const prototypeData = {
+            labels: ['Prototipe Awal (V1)', 'Versi Perbaikan (V2)', 'Versi Final (V3)'],
+            datasets: [{
+                label: 'Jumlah Revisi Desain',
+                data: [12, 5, 2],
+                backgroundColor: chartColors.green,
+                borderColor: chartColors.darkBlue,
+                borderWidth: 1,
+                borderRadius: 4
+            }]
+        };
+        new Chart(document.getElementById('prototypeChart'), {
+            type: 'bar',
+            data: prototypeData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        const productionCostData = {
+            labels: ['Ponsel', 'Mobil', 'Pakaian'],
+            datasets: [
+                {
+                    label: 'Bahan Baku',
+                    data: [50, 40, 35],
+                    backgroundColor: chartColors.blue,
+                },
+                {
+                    label: 'Tenaga Kerja',
+                    data: [20, 25, 30],
+                    backgroundColor: chartColors.green,
+                },
+                {
+                    label: 'Mesin & Overhead',
+                    data: [15, 25, 20],
+                    backgroundColor: chartColors.yellow,
+                },
+                {
+                    label: 'Logistik & Pemasaran',
+                    data: [15, 10, 15],
+                    backgroundColor: chartColors.red,
+                }
+            ]
+        };
+        new Chart(document.getElementById('productionCostChart'), {
+            type: 'bar',
+            data: productionCostData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: { stacked: true },
+                    y: { stacked: true, ticks: { callback: (value) => value + '%' } }
+                },
+                plugins: {
+                     legend: {
+                        position: 'bottom',
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        const massProductionData = {
+            labels: ['Bulan 1', 'Bulan 2', 'Bulan 3', 'Bulan 4', 'Bulan 5', 'Bulan 6'],
+            datasets: [{
+                label: 'Unit Diproduksi (dalam ribuan)',
+                data: [50, 150, 400, 800, 1200, 1500],
+                fill: true,
+                backgroundColor: 'rgba(255, 107, 107, 0.2)',
+                borderColor: chartColors.red,
+                tension: 0.3,
+                pointBackgroundColor: chartColors.red,
+                pointRadius: 4
+            }]
+        };
+        new Chart(document.getElementById('massProductionChart'), {
+            type: 'line',
+            data: massProductionData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                 plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+    </script>
+</body>
+</html>
